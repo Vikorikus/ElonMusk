@@ -1,0 +1,47 @@
+.modal-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+}
+
+.modal-patch {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.modal-details {
+  text-align: left;
+  line-height: 1.6;
+  max-height: 250px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.modal-close-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  background-color: #228be6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.modal-close-btn:hover {
+  background-color: #1c7ed6;
+}
+
+.modal-details::-webkit-scrollbar {
+  width: 4px;
+}
+.modal-details::-webkit-scrollbar-thumb {
+  background: #e9ecef;
+  border-radius: 10px;
+}
